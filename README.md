@@ -239,8 +239,13 @@ Dessa forma, o projeto reuniu conhecimentos de programação, banco de dados, en
 ---
 
 **Instituição:&#x20;**&#x49;nstituto Federal de Educação, Ciência e Tecnologia do Ceará (IFCE) – Campus Horizonte.
+
 **Curso:** Análise e Desenvolvimento de Sistemas
+
 **Disciplina:** Engenharia de Software e Sistemas Operacionais
+
 **Professores:** Mário Wilson Paiva Pereira e José Stelio Sampaio Bastos Neto
+
 **Equipe:** Heloísa Pierre, Heloísa Holanda, Renata Araújo e Laís de Moura
+
 **Ano:** 2026
